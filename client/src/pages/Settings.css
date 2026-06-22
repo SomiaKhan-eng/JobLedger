@@ -1,0 +1,16 @@
+.set-wrap { max-width: 760px; margin: 0 auto; padding: 36px 32px; }
+.set-header { margin-bottom: 36px; }
+.set-title { font-size: 30px; font-weight: 400; letter-spacing: -0.8px; margin-bottom: 4px; color: var(--text-1); }
+.set-sub { font-size: 12px; color: var(--text-3); }
+.set-section { margin-bottom: 28px; }
+.set-section-label { margin-bottom: 10px; }
+.set-card { padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+.set-row { display: flex; gap: 16px; }
+.set-field { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.set-actions { display: flex; justify-content: flex-end; padding-top: 8px; border-top: 1px solid var(--border); }
+.set-cv-current { display: flex; align-items: center; gap: 12px; background: var(--green-bg); border: 1px solid #2e7d5e25; border-radius: var(--radius-sm); padding: 14px; }
+.set-cv-empty { background: var(--bg-3); border-radius: var(--radius-sm); padding: 14px; font-size: 13px; color: var(--text-3); text-align: center; }
+.set-upload-area { display: flex; flex-direction: column; gap: 8px; }
+.set-upload-btn { align-self: flex-start; }
+.set-danger-card { border-color: #c0392b20; }
+.set-danger-row { display: flex; justify-content: space-between; align-items: center; gap: 24px; }

@@ -1,0 +1,20 @@
+.apps-wrap { max-width: 1200px; margin: 0 auto; padding: 36px 32px; }
+.apps-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; }
+.apps-title { font-size: 30px; font-weight: 400; letter-spacing: -0.8px; margin-bottom: 4px; }
+.apps-sub { font-size: 12px; color: var(--text-3); }
+.apps-filters { display: flex; gap: 4px; margin-bottom: 16px; }
+.apps-filter-btn { display: flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: var(--radius-sm); font-size: 12px; color: var(--text-3); background: transparent; border: 1px solid transparent; transition: all 0.15s; }
+.apps-filter-btn:hover { color: var(--text-1); background: var(--bg-3); }
+.apps-filter-active { color: var(--navy) !important; background: var(--blue-bg) !important; border-color: #3d4c7425 !important; font-weight: 500; }
+.apps-filter-count { font-size: 10px; background: var(--bg-3); border: 1px solid var(--border); padding: 1px 6px; border-radius: 10px; color: var(--text-3); }
+.apps-thead { display: grid; grid-template-columns: 2fr 1.5fr 1fr 1.2fr 80px; padding: 10px 20px; background: var(--bg-3); border-bottom: 1px solid var(--border); border-radius: var(--radius) var(--radius) 0 0; font-size: 11px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.6px; font-weight: 600; }
+.apps-row { display: grid; grid-template-columns: 2fr 1.5fr 1fr 1.2fr 80px; padding: 14px 20px; align-items: center; border-bottom: 1px solid var(--border); cursor: pointer; transition: background 0.12s; background: var(--bg-2); }
+.apps-row:last-child { border-bottom: none; border-radius: 0 0 var(--radius) var(--radius); }
+.apps-row:hover { background: var(--bg); }
+.apps-role { font-size: 13px; font-weight: 500; color: var(--text-1); }
+.apps-company { font-size: 13px; color: var(--text-2); }
+.apps-deadline { font-size: 12px; color: var(--text-3); }
+.apps-actions { display: flex; justify-content: flex-end; }
+.apps-del { background: transparent; border: 1px solid transparent; color: var(--text-4); font-size: 12px; padding: 4px 8px; border-radius: var(--radius-sm); transition: all 0.15s; }
+.apps-del:hover { border-color: var(--red); color: var(--red); }
+.apps-empty { padding: 60px; text-align: center; color: var(--text-3); font-size: 13px; background: var(--bg-2); border-radius: 0 0 var(--radius) var(--radius); }

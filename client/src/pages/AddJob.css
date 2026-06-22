@@ -1,0 +1,10 @@
+.addjob-wrap { max-width: 720px; margin: 0 auto; padding: 36px 32px; }
+.addjob-header { margin-bottom: 24px; }
+.addjob-title { font-size: 30px; font-weight: 400; letter-spacing: -0.8px; margin-bottom: 4px; }
+.addjob-sub { font-size: 12px; color: var(--text-3); }
+.addjob-card { padding: 32px; }
+.addjob-form { display: flex; flex-direction: column; gap: 18px; }
+.addjob-row { display: flex; gap: 16px; }
+.addjob-field { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.addjob-ta { resize: vertical; }
+.addjob-actions { display: flex; gap: 10px; justify-content: flex-end; padding-top: 12px; border-top: 1px solid var(--border); margin-top: 4px; }
